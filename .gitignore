@@ -1,0 +1,31 @@
+# Local workspace folders (keep folder structure via .gitkeep)
+skills/*
+!skills/.gitkeep
+raw-footage/*
+!raw-footage/.gitkeep
+references/*
+!references/.gitkeep
+output/*
+!output/.gitkeep
+
+# Secrets & Python virtual environments
+.env
+.env.*
+.venv/
+venv/
+
+# Generated media, caches & build artifacts
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.srt
+build/
+segments/
+models/
+
+# Python & OS clutter
+__pycache__/
+*.py[cod]
+.DS_Store
